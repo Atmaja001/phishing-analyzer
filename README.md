@@ -8,10 +8,12 @@ A Python script that gives an email a risk score and explains why.
 - Links that use a raw IP address (40 points)
 
 ## How to run
-    python analyser.py test.eml
+    python analyzer.py test.eml
 
 ## Results
-![Screenshot of the output](screenshot.png)
+![Screenshot 1](screensho1.png.png)
+![Screenshot 2](screenshot2.png.png)
+![Screenshot 3](screenshot3.png.png)
 
 ## Limitations
 It matches words without understanding context, so harmless emails
